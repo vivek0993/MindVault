@@ -222,7 +222,3 @@ For issues or questions:
 - [ ] Browser extension
 - [ ] API key management UI
 - [ ] Export/import functionality
-
----
-
-Built with ❤️ using Claude AI and modern web technologies.
